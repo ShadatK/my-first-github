@@ -1,6 +1,12 @@
-git init
+git init --> one-time for each project to start git
+git add . --> every-time to add
+git commit -m "first commit" --> every-time to add
+git branch -M main --> one-time for each project
+git remote add origin https://github.com/ShadatK/my-first-github.git --> one-time for each project
+git push -u origin main --> every-time to add BUT only git push
+
+
+For every-time:
 git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/ShadatK/my-first-github.git
-git push -u origin main
+git commit -m ""
+git push
